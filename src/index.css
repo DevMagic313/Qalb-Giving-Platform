@@ -1,0 +1,112 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 48 45% 98%;
+    --foreground: 172 17% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 172 17% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 172 17% 20%;
+
+    --primary: 184 100% 24%;
+    --primary-foreground: 48 45% 98%;
+
+    --secondary: 64 50% 84%;
+    --secondary-foreground: 184 100% 24%;
+
+    --muted: 64 50% 90%;
+    --muted-foreground: 172 5% 40%;
+
+    --accent: 33 65% 62%;
+    --accent-foreground: 172 17% 20%;
+
+    --destructive: 2 73% 52%;
+    --destructive-foreground: 48 45% 98%;
+
+    --border: 184 30% 84%;
+    --input: 184 30% 84%;
+    --ring: 184 100% 24%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 172 17% 20%;
+    --foreground: 48 45% 98%;
+
+    --card: 172 17% 16%;
+    --card-foreground: 48 45% 98%;
+
+    --popover: 172 17% 16%;
+    --popover-foreground: 48 45% 98%;
+
+    --primary: 184 100% 30%;
+    --primary-foreground: 48 45% 98%;
+
+    --secondary: 64 30% 70%;
+    --secondary-foreground: 172 17% 20%;
+
+    --muted: 172 17% 28%;
+    --muted-foreground: 64 5% 75%;
+
+    --accent: 33 65% 52%;
+    --accent-foreground: 48 45% 98%;
+
+    --destructive: 2 73% 42%;
+    --destructive-foreground: 48 45% 98%;
+
+    --border: 172 17% 30%;
+    --input: 172 17% 30%;
+    --ring: 184 100% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair;
+  }
+
+  .arabic {
+    @apply font-arabic;
+  }
+
+  /* Islamic geometric pattern background */
+  .pattern-bg {
+    background-color: #f9f7f7;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23006d77' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #006D77;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #005964;
+}
